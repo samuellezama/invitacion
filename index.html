@@ -745,7 +745,7 @@
   let guestCount = 0;
   const guestSpan = document.getElementById('guestCount');
   document.getElementById('plusBtn').addEventListener('click', ()=>{
-    if(guestCount < 8){ guestCount++; guestSpan.textContent = guestCount; }
+    if(guestCount < 1){ guestCount++; guestSpan.textContent = guestCount; }
   });
   document.getElementById('minusBtn').addEventListener('click', ()=>{
     if(guestCount > 0){ guestCount--; guestSpan.textContent = guestCount; }
